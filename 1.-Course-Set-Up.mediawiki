@@ -22,7 +22,7 @@ Date started: 2022-01-11; completed: 2022-01-11
 == Objective ==
 * Set up the docker
 
-Time estimated: 1 h; taken x h; <br/>
+Time estimated: 1 h; taken 2.5 h; <br/>
 Date started: 2022-01-11; completed: 2022-01-11
 
 == Progress ==
