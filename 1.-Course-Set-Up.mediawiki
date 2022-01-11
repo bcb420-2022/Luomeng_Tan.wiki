@@ -1,0 +1,31 @@
+__TOC__
+
+= 1.1 Account Set Up =
+
+== Objective ==
+* To set up the github repo in the bcb420-2021 organization and the student wiki page.
+
+Time estimated: 1 h; taken x h; <br/>
+Date started: 2022-01-11; completed: 2021-01-11
+
+== Progress ==
+* Submit an issue in the bcb420-2021 organization with my GitHub username.
+* After being approved, created the student wiki page.
+
+== Conclusion and Outlook ==
+*
+
+= 1.2 Docker Set Up =
+
+
+== Objective ==
+*
+
+Time estimated: 1 h; taken x h; <br/>
+Date started: 2022-01-11; completed: 2021-01-11
+
+== Progress ==
+*
+
+== Conclusion and Outlook ==
+*
