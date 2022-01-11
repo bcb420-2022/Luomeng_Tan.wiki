@@ -5,27 +5,40 @@ __TOC__
 == Objective ==
 * To set up the github repo in the bcb420-2021 organization and the student wiki page.
 
-Time estimated: 1 h; taken x h; <br/>
-Date started: 2022-01-11; completed: 2021-01-11
+Time estimated: 1 h; taken 1.5 h; <br/>
+Date started: 2022-01-11; completed: 2022-01-11
 
 == Progress ==
 * Submit an issue in the bcb420-2021 organization with my GitHub username.
 * After being approved, created the student wiki page.
+* Add links to my wiki page and repo to the main Student Wiki page.
 
 == Conclusion and Outlook ==
-*
+* Finished the basic setup for this course. I will set up the docker next.
+
 
 = 1.2 Docker Set Up =
 
-
 == Objective ==
-*
+* Set up the docker
 
 Time estimated: 1 h; taken x h; <br/>
-Date started: 2022-01-11; completed: 2021-01-11
+Date started: 2022-01-11; completed: 2022-01-11
 
 == Progress ==
-*
+* Download and install the Docker
+** I got the following error when running "docker run hello-world" to test
+*** docker: Error response from daemon: dial unix docker.raw.sock: connect: no such file or directory.
+*** And the Docker Desktop App never ends starting up
+** the problem is solved by doing Docker menu -> Troubleshoot -> Reset to factory defaults.
+* Pull the course docker image with the following command
+<pre>
+docker run -e PASSWORD=changeit --rm \
+  -v "$(pwd)":/home/rstudio/projects -p 8787:8787 \
+  risserlin/bcb420-base-image:winter2022
+</pre>
+* In web browser, go to "localhost:8787" to open Rstudio in Docker
+* I download the [https://github.com/bcb420-2022/Luomeng_Tan/blob/main/Task4_notebook.Rmd notebook file] created in the Rstudio in Docker by clicking the Export in the gear dropdown in the bottom left panel.
 
 == Conclusion and Outlook ==
-*
+* I got familiarized with Docker, which is a powerful and useful software to use for bioinformaticians for reproducibility.
