@@ -8,12 +8,8 @@ __TOC__
 * Programs: BCB specialist, Comp Sci major
 
 = Journals =
-# [[Journal-1_Course_Set_Up | Course Set Up]]
-## [[Journal-1_Course_Set_Up#Account_Set_Up  | Account Set Up ]]
-## [[Journal-1_Course_Set_Up#Docker_Set_Up | Docker Set Up]]
+# [[1.Course_Set_Up | Course Set Up]]
+## [[1.Course_Set_Up#1.1Account_Set_Up  | Account Set Up ]]
+## [[1.Course_Set_Up#1.2Docker_Set_Up | Docker Set Up]]
 
 = Assignments =
-
-
-<br/>
-This copyrighted material is licensed under a Creative Commons Attribution 4.0 International License.
