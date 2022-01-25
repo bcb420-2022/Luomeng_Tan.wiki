@@ -1,0 +1,6 @@
+__TOC__
+
+= Notes =
+Since I have already gone over all the chapters and took notes (journals) in BCB441 which is taught by Prof Steipe last semester, I am not going to write it again. I reviewed the contents that I am not familiar with to prepare for the quiz. I also reviewed the R coding style chapter. Here is the link to my Journal <ref>Tan, L. (2020, September 29) In Luomeng Tan's student wiki. Retrieved January 25, 2022 from http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Luomeng_Tan/Journal</ref> in BCB441: http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Luomeng_Tan/Journal
+
+<references/>
