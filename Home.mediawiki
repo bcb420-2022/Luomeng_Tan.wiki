@@ -11,5 +11,7 @@ __TOC__
 # [[1.-Course-Set-Up | Course Set Up]]
 ## [[1.-Course-Set-Up#11_Account_Set_Up  | Account Set Up ]]
 ## [[1.-Course-Set-Up#12_Docker_Set_Up | Docker Set Up]]
+# [[2.-Basic-course-prep | Basic course prep]]
+# [[3.-R-basics | R basics]]
 
 = Assignments =
