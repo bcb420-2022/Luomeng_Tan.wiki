@@ -1,15 +1,34 @@
 __TOC__
 
-= 3.1  =
+= Plagiarism and academic integrity =
 
 == Objective ==
-* To 
+* To know the situation of plagiarism and to learn how to avoid plagiarism.
 
-Time estimated: 1 h; taken x h; <br/>
-Date started: 2022-01-24; completed: 2022-01-24
+Time estimated: 0.5 h; taken 0.5 h; <br/>
+Date started: 2022-01-25; completed: 2022-01-25
 
 == Progress ==
-* 
+* Everything that's not your own should be cited.
+* We can use information from other sources, which is super helpful in many cases, as long as we properly cite them.
+* In this course, use APA format
+* If you are unsure about whether or not to reference, simply ask.
+; Task
+* According to this guideline<ref>AUT Library. (September 9, 2021) APA 7th Referencing Style Guide. Retrieved September 29, 2021 from https://aut.ac.nz.libguides.com/APA7th</ref>, I got the following
+* To cite a journal article: 
+::: Last name, First name initial. (Year) Title of the article. ''Journal title, volume''(issue). page-page.
+:::: e.g.) Tan, L. (2020) It's a nice day. ''Natural, 21''(1). 1-2.
+* To cite a piece of code in a StackOverflow article:
+::: Last name, First name initial. (Year, Month day) ''Title of the article.'' Retrieved month day, year, from URL
+:::: e.g.) Tan, L. (2020, September 29) ''It's a nice day.'' Retrieved September 29, 2021, from www.abc.com
+* To cite a classmate’s journal:
+::: Last name, First name initial. (Year, Month day) In student wiki. Retrieved month day, year, from URL
+:::: e.g.) Tan, L. (2020, September 29) In Luomeng Tan's student wiki. Retrieved January 25, 2022, from https://github.com/bcb420-2022/Luomeng_Tan/wiki/2.-Basic-course-prep
 
 == Conclusion and Outlook ==
-* 
+* Academic integrity is a serious problem and needs extra effort on it in order to avoid it. Always stay alert. 
+
+= Other chapters =
+Since I have already gone over all the chapters and took notes (journals) in BCB441 which is taught by Prof Steipe last semester, I am not going to write it again. I simply skimmed through the contents. Here is the link to my Journal <ref>Tan, L. (2020, September 29) In Luomeng Tan's student wiki. Retrieved January 25, 2022 from http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Luomeng_Tan/Journal</ref> in BCB441: http://steipe.biochemistry.utoronto.ca/abc/students/index.php/User:Luomeng_Tan/Journal
+
+<references/>
