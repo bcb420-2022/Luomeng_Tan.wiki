@@ -5,11 +5,14 @@ __TOC__
 == Objective ==
 * To find a RNA-seq dataset from GEO.
 
-Time estimated: 1 h; taken x h; <br/>
+Time estimated: 1 h; taken 1 h; <br/>
 Date started: 2022-02-11; completed: 2022-02-11
 
 == Progress ==
-* 
+* I didn't use the GEOmetadb in R to find the dataset. I simply go to NCBI GEO search website and search with the keywords "((Expression profiling by high throughput sequencing[DataSet Type]) AND homo sapiens[Organism]) AND cancer".
+* I selected the data that have a paper associated with and have at least 3 replicates for each condition.
+* The dataset I have selected is [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178521 GSE178521].
+* I Claim the dataset on the dataset signup page of the student wiki.
 
 == Conclusion and Outlook ==
-*
+* I will clean the data and map the genes to HUGO symbols.
