@@ -1,0 +1,15 @@
+__TOC__
+
+= Step 1 - Find a dataset to use =
+
+== Objective ==
+* To find a RNA-seq dataset from GEO.
+
+Time estimated: 1 h; taken x h; <br/>
+Date started: 2022-02-11; completed: 2022-02-11
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+*
