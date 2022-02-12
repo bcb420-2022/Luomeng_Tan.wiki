@@ -16,3 +16,19 @@ Date started: 2022-02-11; completed: 2022-02-11
 
 == Conclusion and Outlook ==
 * I will clean the data and map the genes to HUGO symbols.
+
+
+= Step 2 - Clean the data and map the genes to HUGO symbols =
+
+== Objective ==
+* To clean the data and map the genes to HUGO symbols.
+
+Time estimated: 1 h; taken 2 h; <br/>
+Date started: 2022-02-11; completed: 2022-02-11
+
+== Progress ==
+* I started an R markdown notebook to document my process and the code.
+* I followed the slides in lecture 3 and 4 to get the data in R and in lecture 5 to map the genes to HUGO symbols.
+
+== Conclusion and Outlook ==
+* I will do the normalization on the datasets.
