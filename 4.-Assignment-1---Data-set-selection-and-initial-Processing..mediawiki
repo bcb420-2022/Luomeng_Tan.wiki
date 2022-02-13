@@ -32,3 +32,20 @@ Date started: 2022-02-11; completed: 2022-02-11
 
 == Conclusion and Outlook ==
 * I will do the normalization on the datasets.
+
+
+= Step 3 - Apply normalization =
+
+== Objective ==
+* To apply normalization to the dataset and show some plots demonstrate the dataset before and after normalization.
+
+Time estimated: 1 h; taken 1 h; <br/>
+Date started: 2022-02-12; completed: 2022-02-12
+
+== Progress ==
+* I used TMM from the edgeR package to do the normalization.
+* I plotted box plots and density plots for the dataset before and after normalization.
+
+== Conclusion and Outlook ==
+* I nearly finish assignment 1, just with some confusion about the coverage that needs to be checked.
+
