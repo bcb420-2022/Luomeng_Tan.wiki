@@ -49,3 +49,20 @@ Date started: 2022-02-12; completed: 2022-02-12
 == Conclusion and Outlook ==
 * I nearly finish assignment 1, just with some confusion about the coverage that needs to be checked.
 
+= Step 4 - Finalize the report =
+
+== Objective ==
+* To check the notebook meet the requirement of A1 and submit it.
+
+Time estimated: 1 h; taken 2 h; <br/>
+Date started: 2022-02-13; completed: 2022-02-13
+
+== Progress ==
+* I added some interpretations in the notebook.
+* I tested my notebook will compile with our docker by running the command in the handout.
+* I pushed the RNotebook and HTML notebook to my repo.
+* I submit the link to student wiki and readme file of my repo, and the HTML file to quercus. 
+
+== Conclusion and Outlook ==
+* I think this assignment is very helpful. Processing and analyzing RNA sequencing data is a common task in bioinformatic labs.
+
