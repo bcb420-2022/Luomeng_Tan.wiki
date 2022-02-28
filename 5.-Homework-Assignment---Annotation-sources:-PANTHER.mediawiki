@@ -3,15 +3,40 @@ __TOC__
 = PANTHER =
 
 == Objective ==
-* To 
+* To find an annotation data set for human genes
 
-Time estimated: x h; taken x h; <br/>
+Time estimated: 2 h; taken 2 h; <br/>
 Date started: 2022-02-28; completed: 2022-02-28
 
-== Progress ==
-* 
+== Process ==
+* Search on Google any data set that adds annotations to human genes that are not taken by other students in the class.
+
+== Result ==
+1. What sort of data is it? What sort of information does it offer us?
+
+: PANTHER<ref name="panther">Mi, H., Ebert, D., Muruganujan, A., Mills, C., Albou, L. P., Mushayamaha, T., & Thomas, P. D. (2021). PANTHER version 16: a revised family classification, tree-based classification tool, enhancer regions and extensive API. Nucleic acids research, 49(D1), D394–D403. https://doi.org/10.1093/nar/gkaa1106</ref> stands for Protein ANalysis THrough Evolutionary Relationships. It gives the gene names and symbols, family and subfamily, protein class, and also a link to a page showing details of the gene including different IDs and orthologs of the gene with given gene IDs from all domains of life including Homo sapiens. It also classifies the genes based on their family and subfamily, molecular function, biological process, and pathway<ref name="panther"/>.
+
+2. When and where was it published? Was it published?
+
+: It was first published in 2003<ref>Thomas, P. D., Campbell, M. J., Kejariwal, A., Mi, H., Karlak, B., Daverman, R., Diemer, K., Muruganujan, A., & Narechania, A. (2003). PANTHER: a library of protein families and subfamilies indexed by function. Genome research, 13(9), 2129–2141. https://doi.org/10.1101/gr.772403</ref> in the journal Genome Research.
+
+3. Is this annotation set updated regularly or is it a static source?
+
+: PANTHER is updated regularly, and the latest version (Version 17.0) is updated on 2022-02-22.
+
+4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+
+: http://www.pantherdb.org/
+
+5. How is the data formatted and released? Does it exist in some sort of standard file format?
+
+: It allows the inputs to be IDs including Ensembl ID, Gene ID, Gene symbol, HGNC, UniProtKB, etc. The output can be downloaded as a text file.
+
+6. What identifiers are associated with these annotations?
+
+: The input can be IDs such as Ensembl ID, Gene ID, Gene symbol, HGNC, UniProtKB. It will output the gene symbol, HGNC, and UniProtKB.
 
 == Conclusion and Outlook ==
-* 
+* PANTHER is a good source if we have a list of genes and want to classify them based on a certain feature.
 
 <references/>
