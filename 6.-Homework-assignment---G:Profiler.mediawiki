@@ -1,0 +1,46 @@
+__TOC__
+
+= G:Profiler =
+
+== Objective ==
+* To get familiar with GProfiler with an example gene list.
+
+Time estimated: 2 h; taken 1 h; <br/>
+Date started: 2022-03-08; completed: 2022-03-08
+
+== Process ==
+* Copy and paste the list of genes provided to GProfiler
+* Select "all results" (in order to find TFEC for Q6) and set "Significance threshold" to be "BH FDR" in advanced options
+* Select "Reactome", "Go biologoical process", and "Wiki pathways" as "Data sources"
+* Run query
+
+== Result ==
+1. What is the top term returned in each data source?
+: GO:BP - immune system process (GO:0002376), padj = 7.171×10-150
+: REAC - immune system (REAC:R-HSA-168256), padj = 6.800×10-78
+: WP - TYROBP causal network in microglia (WP:WP3945), padj = 1.161×10-20
+
+2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+: GO:0002376 - T = 424
+: REAC:R-HSA-168256 - T = 331
+: WP:WP3945 - T = 286
+
+3. How many genes from our query are found in the above genesets?
+: GO:0002376 - T∩Q = 287
+: REAC:R-HSA-168256 - T∩Q = 218
+: WP:WP3945 - T∩Q = 27
+
+4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+: Yes, now the top terms are:
+: GO:BP - antigen processing and presentation (GO:0019882), padj = 3.764×10-39
+: REAC - Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell (REAC:R-HSA-198933), padj = 1.150×10-27
+: WP - same as before
+
+5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+: I think this list should represent the immunoreactive subtype since many of the top terms are related to the immune response. Howeever, it could also be the proliferative subtypes since there are also some top terms in GO:BP related to proliferation.
+
+6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+: No, TFEC is not found in any of the pathways. But it is associated with some GO: BP terms, all related to heat response.
+
+== Conclusion and Outlook ==
+* GProfiler is a handful and rich resource to use for differential expression analysis since we can know what processes or pathways our differentially expressed genes are enriched on such that we can refer to the function or impact of some mutations.
