@@ -1,0 +1,44 @@
+__TOC__
+
+= Step 1 - Differential Gene Expression =
+
+== Objective ==
+* To perform the differential gene expression analysis on the normalized data from A1.
+
+Time estimated: 2 h; taken x h; <br/>
+Date started: 2022-03-11; completed: 2022-03-11
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+* 
+
+= Step 2 - Thresholded over-representation analysis =
+
+== Objective ==
+* To 
+
+Time estimated: 2 h; taken x h; <br/>
+Date started: 2022-03-11; completed: 2022-03-11
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+* 
+
+= Step 2 - Interpretation =
+
+== Objective ==
+* To 
+
+Time estimated: 1 h; taken x h; <br/>
+Date started: 2022-03-11; completed: 2022-03-11
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+* 
+
