@@ -5,14 +5,17 @@ __TOC__
 == Objective ==
 * To perform the differential gene expression analysis on the normalized data from A1.
 
-Time estimated: 2 h; taken x h; <br/>
+Time estimated: 2 h; taken 4 h; <br/>
 Date started: 2022-03-11; completed: 2022-03-11
 
 == Progress ==
-* 
+* Get the normalized data from assignment 1
+* Use edgeR to get the result of differential gene expression analysis
+* Draw MA plots and label genes of interest
+* Plot the heatmap for top hits
 
 == Conclusion and Outlook ==
-* 
+* Luckily I got some significant genes. However, only 7 of them pass the correction. From the heatmap, the samples with the same condition are clustered together. 
 
 = Step 2 - Thresholded over-representation analysis =
 
