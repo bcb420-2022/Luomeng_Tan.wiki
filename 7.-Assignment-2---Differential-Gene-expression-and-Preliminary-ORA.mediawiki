@@ -40,14 +40,16 @@ Date started: 2022-03-12; completed: 2022-03-12
 = Step 3 - Interpretation =
 
 == Objective ==
-* To 
+* To answer the 2 questions in the handout.
 
-Time estimated: 1 h; taken x h; <br/>
+Time estimated: 1 h; taken 0.5 h; <br/>
 Date started: 2022-03-12; completed: 2022-03-12
 
 == Progress ==
-* 
+* Answer the following two questions:
+** Do the over-representation results support conclusions or mechanism discussed in the original paper?
+** Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your results.
 
 == Conclusion and Outlook ==
-* 
+* My results support a conclusion in the original paper. Since the RNA-seq data is only a small part of the paper, there aren't so many words about that, but the knowledge in the paper helps me to interpret the results. See details in the notebook.
 
