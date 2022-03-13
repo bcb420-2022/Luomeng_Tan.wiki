@@ -20,24 +20,30 @@ Date started: 2022-03-11; completed: 2022-03-11
 = Step 2 - Thresholded over-representation analysis =
 
 == Objective ==
-* To 
+* To perform the thresholded over-representation analysis on my list of differentially expressed genes.
 
-Time estimated: 2 h; taken x h; <br/>
-Date started: 2022-03-11; completed: 2022-03-11
+Time estimated: 2 h; taken 4 h; <br/>
+Date started: 2022-03-12; completed: 2022-03-12
 
 == Progress ==
-* 
+* Order the differentially expressed genes by p-value
+* Only use the genes with p-value < 0.05
+* Get a list of all differentially expressed genes 
+* Get a list of only up-regulated genes and a list of only down-regulated genes
+* Use g:Profiler on all of the three lists separately
+* All of them used same options: "ordered query", "all results", "Benjamini-Hochberg FDR", threshold = 0.05, data source: Reactome, GO: biologoical process, and Wiki pathways
+* Put the screenshots and images in Rnotebook and interpret the results.
 
 == Conclusion and Outlook ==
-* 
+* The results show that knockdown or inhibition of PRMT5 can decrease cell survival. See details in the notebook.
 
-= Step 2 - Interpretation =
+= Step 3 - Interpretation =
 
 == Objective ==
 * To 
 
 Time estimated: 1 h; taken x h; <br/>
-Date started: 2022-03-11; completed: 2022-03-11
+Date started: 2022-03-12; completed: 2022-03-12
 
 == Progress ==
 * 
