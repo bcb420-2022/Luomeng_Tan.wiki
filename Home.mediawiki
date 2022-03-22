@@ -15,6 +15,7 @@ __TOC__
 # [[3.-R-basics | R basics]]
 # [[5.-Homework-Assignment---Annotation-sources:-PANTHER | Homework Assignment - Annotation sources: PANTHER]]
 # [[6.-Homework-assignment---G:Profiler | Homework Assignment - G:Profiler]]
+# [[8.-Homework-assignment---GSEA | Homework Assignment - GSEA]]
 
 = Assignments =
 # [[4.-Assignment-1---Data-set-selection-and-initial-Processing. | Assignment 1 - Data set selection and initial processing]]
