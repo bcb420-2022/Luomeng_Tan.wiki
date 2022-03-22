@@ -5,7 +5,7 @@ __TOC__
 == Objective ==
 * To practice using GSEA on a ranked list comparing mesenchymal and immunoreactive ovarian cancer subtypes(mesenchymal genes have positive scores, immunoreactive have negative scores).
 
-Time estimated: 2 h; taken x h; <br/>
+Time estimated: 2 h; taken 1.5 h; <br/>
 Date started: 2022-03-18; completed: 2022-03-18
 
 == Process ==
