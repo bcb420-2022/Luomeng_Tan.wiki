@@ -1,0 +1,43 @@
+__TOC__
+
+= Step 1 - Non-thresholded Gene set Enrichment Analysis =
+
+== Objective ==
+* To 
+
+Time estimated: x h; taken x h; <br/>
+Date started: 2022-03-31; completed: 2022-03-31
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+* 
+
+= Step 2 - Visualize your Gene set Enrichment Analysis in Cytoscape =
+
+== Objective ==
+* To 
+
+Time estimated: x h; taken x h; <br/>
+Date started: 2022-04-01; completed: 2022-04-01
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+* 
+
+= Step 3 - Interpretation and detailed view of results =
+
+== Objective ==
+* To 
+
+Time estimated: x h; taken x h; <br/>
+Date started: 2022-04-01; completed: 2022-04-01
+
+== Progress ==
+* 
+
+== Conclusion and Outlook ==
+* 
