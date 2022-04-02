@@ -30,16 +30,18 @@ Date started: 2022-04-01; completed: 2022-04-01
 = Step 2 - Visualize your Gene set Enrichment Analysis in Cytoscape =
 
 == Objective ==
-* To 
+* To visualize the GSEA results using Cytoscape
 
-Time estimated: x h; taken x h; <br/>
-Date started: 2022-04-01; completed: 2022-04-01
+Time estimated: 2 h; taken 4 h; <br/>
+Date started: 2022-04-02; completed: 2022-04-02
 
 == Progress ==
-* 
+* Used EnrichmentMap App in Cytoscape to create a network from GSEA results
+* Used AutoAnnote App to annotate the network
+* Tried to create a theme network but failed
 
 == Conclusion and Outlook ==
-* 
+* The major themes from the map are not straightforward for me to relate to the original paper. 
 
 = Step 3 - Interpretation and detailed view of results =
 
