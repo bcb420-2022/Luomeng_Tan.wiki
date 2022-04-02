@@ -3,16 +3,29 @@ __TOC__
 = Step 1 - Non-thresholded Gene set Enrichment Analysis =
 
 == Objective ==
-* To 
+* To perform the non-thresholded gene set enrichment analysis on the differential expressed genes from A2.
 
-Time estimated: x h; taken x h; <br/>
-Date started: 2022-03-31; completed: 2022-03-31
+Time estimated: 1 h; taken 1 h; <br/>
+Date started: 2022-04-01; completed: 2022-04-01
 
 == Progress ==
-* 
+* Loaded the qlf_output_hits from A2 (15159 genes)
+* Calculate the rank and create a ranked gene set
+* I used the [http://download.baderlab.org/EM_Genesets/ baderlab geneset] collection from March 1, 2021 containing GO biological process, no IEA and pathways
+* Loaded the geneset and ranked list into GSEA software
+* Ran GSEAPreranked with the following parameters:
+** Required Fields:
+*** Gene set database: baderlab geneset
+*** Number of Permutations: 1000 (default)
+*** Ranked list: our list
+*** Collapse/ Remap to gene symbols: No collapse
+*** Chip platform: ftp.broadinstitute.org://pub/gsea/annotations_versioned/Human_HGNC_ID_MSigDB.v7.5.1.chip
+** Basic Fields:
+*** Max size: 200
+*** Min size: 15
 
 == Conclusion and Outlook ==
-* 
+* I can find some terms mentioned in the paper appears in the na_pos phenotype (up-regulated) although they are not very statistically significant, I believe this is because those genes doesn't pass the p-value < 0.05 threshold. 
 
 = Step 2 - Visualize your Gene set Enrichment Analysis in Cytoscape =
 
