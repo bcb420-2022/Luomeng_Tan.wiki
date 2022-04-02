@@ -46,13 +46,18 @@ Date started: 2022-04-02; completed: 2022-04-02
 = Step 3 - Interpretation and detailed view of results =
 
 == Objective ==
-* To 
+* To interpret the results and add a post analysis to my main network.
 
-Time estimated: x h; taken x h; <br/>
-Date started: 2022-04-01; completed: 2022-04-01
+Time estimated: 2 h; taken 2 h; <br/>
+Date started: 2022-04-02; completed: 2022-04-02
 
 == Progress ==
-* 
+* Answer the following two questions:
+** Do the enrichment results support conclusions or mechanism discussed in the original paper? How do these results differ from the results you got from Assignment #2 thresholded methods
+** Can you find evidence, i.e. publications, to support some of the results that you see. How does this evidence support your result?
+* Added a signature analysis to the network using the nutraceutical drugs from DrugBank.
+** I downloaded the annotation file from [http://download.baderlab.org/EM_Genesets/March_01_2021/Human/symbol/DrugTargets/Human_DrugBank_nutraceutical_symbol.gmt baderlab] from March 1, 2021 collection.
+** Mann-Whitney (two-sided) test with a cutoff of 0.05
 
 == Conclusion and Outlook ==
-* 
+* The enrichment results are less interpretable for me compared with the thresholded analysis results. The main genes mentioned in the paper are very poor in quality in my analysis, which made the results a bit hard to be related to the publication. The post analysis shows a large overlap between NADH and the theme "coupled transport electron" which includes down-regulated gene sets.
